@@ -1,0 +1,17 @@
+{
+  "number": 441,
+  "name": "adobe-assets-monitor",
+  "title": "Adobe Assets Monitor",
+  "niche": "campaign asset metadata system",
+  "target_user": "creative teams",
+  "primary_skill": "Adobe Creative Suite",
+  "secondary_skills": "Monitor, validation, documentation, privacy-aware sample data",
+  "stack": "design",
+  "kind": "design",
+  "workflow": "monitor a stream of records and surface threshold changes for campaign asset metadata system.",
+  "input_data": "event records",
+  "expected_output": "alert cards and evidence",
+  "uniqueness": "Domain adobe-assets addresses campaign asset metadata system; workflow monitor uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 45,
+  "workflow_index": 1
+}
